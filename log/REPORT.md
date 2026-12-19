@@ -2,7 +2,7 @@
 
 Watching **Islamweb fatwa submission** (https://www.islamweb.net/ar/fatwa/%D8%A7%D8%B3%D8%A3%D9%84-%D8%B9%D9%86-%D9%81%D8%AA%D9%88%D9%89).
 
-- Polls logged: **5895**
+- Polls logged: **5896**
 - Days covered: **89** (2026-09-15 to 2026-12-19)
 - Active hours: 10:00-23:00 Makkah
 
@@ -24,7 +24,7 @@ Watching **Islamweb fatwa submission** (https://www.islamweb.net/ar/fatwa/%D8%A7
 | 20:00 | 482 | 0 | 477 | 5 | 0% |
 | 21:00 | 513 | 0 | 513 | 0 | 0% |
 | 22:00 | 530 | 0 | 530 | 0 | 0% |
-| 23:00 | 222 | 0 | 220 | 2 | 0% |
+| 23:00 | 223 | 0 | 221 | 2 | 0% |
 
 ## Windows seen open
 
@@ -32,7 +32,7 @@ No OPEN poll recorded yet.
 
 ## UNKNOWN readings
 
-11 of 5895 polls could not be classified. A run of these means the page markup changed - run `python watch.py --dump` and update `config.yaml`.
+11 of 5896 polls could not be classified. A run of these means the page markup changed - run `python watch.py --dump` and update `config.yaml`.
 
 ---
 
